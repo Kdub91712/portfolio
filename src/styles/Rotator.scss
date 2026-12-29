@@ -151,6 +151,28 @@
     border-radius: 4px;
 }
 
+.project-featured-devices {
+    justify-content: flex-end;
+    margin-bottom: 8px;
+}
+
+.project-featured-app-badge {
+    display: block;
+    width: 140px;
+    margin: 0 0 10px auto;
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+}
+
+.project-featured-description .project-featured-trademark {
+    font-size: 10px;
+    opacity: 0.7;
+}
+
 .project-featured-description {
     flex: 1;
     min-height: 0;

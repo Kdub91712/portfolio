@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import PageLayout from './pageLayout';
+import DeviceIcons from './deviceIcons';
 
 const TOOLTIP_WIDTH = 180;
 const PADDING = 10;
@@ -19,8 +20,9 @@ const IN_PROGRESS = [
     },
     {
         title: 'Stockory.com',
-        description: 'Stock research and portfolio tracking platform for individual investors.',
-        tech: ['React', 'Next.js', 'Django', 'PostgreSQL', 'Docker'],
+        description: 'Stock research and video platform for individual investors, with companion phone and TV apps.',
+        tech: ['React', 'Next.js', 'React Native', 'Django', 'PostgreSQL', 'Docker'],
+        devices: ['phone', 'tv'],
         link: 'https://stockory.com'
     }
 ]
@@ -32,6 +34,7 @@ const TECH_DESCRIPTIONS = {
     'PostgreSQL':  'Powerful open-source relational database system',
     'React':       'JavaScript library for building user interfaces',
     'Next.js':     'React framework for server-rendered and static web apps',
+    'React Native': 'Framework for building native mobile and TV apps with React',
     'PHP':         'Server-side scripting language for web development',
     'Laravel':     'PHP framework for elegant web application development',
     'Python':      'Versatile language for web, data, and automation',
@@ -119,6 +122,7 @@ export default function RecentProjects() {
                         <div key={index} className="in-progress-card">
                             <a className="in-progress-title" href={project.link} target="_blank" rel="noopener noreferrer">{project.title}</a>
                             <p className="recent-project-description">{project.description}</p>
+                            {project.devices && <DeviceIcons devices={project.devices} />}
                             <div className="recent-project-tech">
                                 { project.tech.map((t, i) =>
                                     <span

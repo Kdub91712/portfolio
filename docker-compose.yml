@@ -5,7 +5,7 @@ services:
       context: .
       dockerfile: Dockerfile
     ports:
-      - "3003:3003"
+      - "3004:3003"
     volumes:
       - ./src:/usr/src/app/src
     environment:

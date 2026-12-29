@@ -1,9 +1,11 @@
 import React, { useState } from 'react'
 import PropTypes from 'prop-types';
 import PageLayout from './pageLayout';
+import DeviceIcons from './deviceIcons';
 import mtbdashScreenshot from '../images/mtbdash.jpg';
 import carcriticalScreenshot from '../images/carcritical.jpg';
 import stockoryScreenshot from '../images/stockory.jpg';
+import googlePlayBadge from '../images/google-play-badge.png';
 
 const PROJECT_GROUPS = [
     { key: 'microservices_campspot',        heading: 'Microservices Work - Campspot.com, Denver, CO (2022-2024)', hidden: false },
@@ -151,8 +153,13 @@ export default function Projects({
                         </a>
                     </div>
                     <div className="project-featured-description">
-                        <p>Stock research and portfolio tracking platform for individual investors.</p>
-                        <p>Built with Django, Next.js and Docker.</p>
+                        <p>Stock research and video platform for individual investors, with companion apps for phones and TVs.</p>
+                        <p>Built with Django, Next.js and Docker, with React Native for the phone and TV apps.</p>
+                        <DeviceIcons devices={['phone', 'tv']} className="project-featured-devices" />
+                        <a href="https://play.google.com/store/apps/details?id=com.stockory.app" target="_blank" rel="noopener noreferrer" className="project-featured-app-badge" aria-label="Get the Stockory Android and Google TV apps on Google Play">
+                            <img src={googlePlayBadge} alt="Get it on Google Play" />
+                        </a>
+                        <p className="project-featured-trademark">Google Play and the Google Play logo are trademarks of Google LLC.</p>
                         <a href="https://stockory.com" target="_blank" rel="noopener noreferrer">Visit Stockory.com</a>
                     </div>
                 </div>
